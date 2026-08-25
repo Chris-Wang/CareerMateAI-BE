@@ -1,0 +1,37 @@
+[2026-02-21T09:32:46.668Z] [info]: server listening on port 3000
+[2026-02-21T09:33:44.022Z] [info]: server listening on port 3000
+[2026-02-21T09:33:54.313Z] [info]: [0mGET /v1/movies [32m200[0m 1.521 ms - 2[0m
+[2026-02-21T09:36:20.264Z] [info]: [0mGET /v1/movies [32m200[0m 0.721 ms - 2[0m
+[2026-02-21T09:36:20.865Z] [info]: [0mGET /v1/movies [32m200[0m 0.730 ms - 2[0m
+[2026-02-21T09:36:21.539Z] [info]: [0mGET /v1/movies [32m200[0m 0.205 ms - 2[0m
+[2026-02-21T09:50:24.535Z] [info]: server listening on port 3000
+[2026-02-21T09:54:09.771Z] [info]: server listening on port 3000
+[2026-02-21T09:54:59.240Z] [info]: server listening on port 3000
+[2026-02-21T09:55:03.968Z] [info]: server listening on port 3000
+[2026-02-21T09:55:26.012Z] [info]: server listening on port 3000
+[2026-02-21T09:55:50.398Z] [info]: server listening on port 3000
+[2026-02-21T09:55:53.086Z] [error]: Final Error Middleware {"req":{"method":"GET","url":"/v1/movies"},"err":{"message":"eeeeerrror","stack":"Error: eeeeerrror\n    at getAllMovies (/Users/mason/Desktop/jr-fullstack-28/2-prac/src/controllers/movie.controller.js:38:9)\n    at Layer.handleRequest (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/router/lib/layer.js:152:17)\n    at next (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/router/lib/route.js:157:13)\n    at Route.dispatch (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/router/lib/route.js:117:3)\n    at handle (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/router/index.js:435:11)\n    at Layer.handleRequest (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/router/lib/layer.js:152:17)\n    at /Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/router/index.js:295:15\n    at processParams (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/router/index.js:582:12)\n    at next (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/router/index.js:291:5)\n    at Function.handle (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/router/index.js:186:3)"}}
+[2026-02-21T09:55:53.089Z] [info]: [0mGET /v1/movies [31m500[0m 2.537 ms - 1093[0m
+[2026-02-21T09:56:36.547Z] [info]: server listening on port 3000
+[2026-02-21T09:56:55.282Z] [info]: server listening on port 3000
+[2026-02-21T10:55:46.938Z] [info]: server listening on port 3000
+[2026-02-21T11:32:19.549Z] [info]: DB connected
+[2026-02-21T11:32:19.552Z] [info]: server listening on port 3000
+[2026-02-21T11:32:48.655Z] [info]: DB connected
+[2026-02-21T11:32:48.657Z] [info]: server listening on port 3000
+[2026-02-21T11:33:22.213Z] [info]: [0mPOST /v1/movies [33m400[0m 10.585 ms - 55[0m
+[2026-02-21T11:33:27.314Z] [error]: Final Error Middleware {"req":{"method":"POST","url":"/v1/movies"},"err":{"message":"next is not a function","stack":"TypeError: next is not a function\n    at model.<anonymous> (/Users/mason/Desktop/jr-fullstack-28/2-prac/src/models/movie.model.js:58:3)\n    at Kareem.execPre (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/kareem/index.js:68:39)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async model.$__save (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/mongoose/lib/model.js:371:5)\n    at async model.save (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/mongoose/lib/model.js:614:5)\n    at async /Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/mongoose/lib/model.js:2750:9\n    at async Promise.all (index 0)\n    at async Function.create (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/mongoose/lib/model.js:2735:11)\n    at async createMovie (/Users/mason/Desktop/jr-fullstack-28/2-prac/src/controllers/movie.controller.js:36:17)"}}
+[2026-02-21T11:33:27.315Z] [info]: [0mPOST /v1/movies [31m500[0m 8.367 ms - 977[0m
+[2026-02-21T11:33:52.454Z] [info]: DB connected
+[2026-02-21T11:33:52.457Z] [info]: server listening on port 3000
+[2026-02-21T11:33:55.357Z] [info]: [0mPOST /v1/movies [32m201[0m 24.012 ms - 125[0m
+[2026-02-21T11:34:24.921Z] [error]: Final Error Middleware {"req":{"method":"POST","url":"/v1/movies/699998235c62f4726b07994a/reviews"},"err":{"message":"movie is not defined","stack":"ReferenceError: movie is not defined\n    at model.<anonymous> (/Users/mason/Desktop/jr-fullstack-28/2-prac/src/models/movie.model.js:51:23)\n    at Kareem.execPre (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/kareem/index.js:68:39)\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n    at async model.$__save (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/mongoose/lib/model.js:371:5)\n    at async model.save (/Users/mason/Desktop/jr-fullstack-28/2-prac/node_modules/mongoose/lib/model.js:614:5)\n    at async createMovieReview (/Users/mason/Desktop/jr-fullstack-28/2-prac/src/controllers/movie.controller.js:164:3)"}}
+[2026-02-21T11:34:24.922Z] [info]: [0mPOST /v1/movies/699998235c62f4726b07994a/reviews [31m500[0m 13.075 ms - 730[0m
+[2026-02-21T11:34:46.043Z] [info]: DB connected
+[2026-02-21T11:34:46.045Z] [info]: server listening on port 3000
+[2026-02-21T11:34:48.293Z] [info]: [0mPOST /v1/movies/699998235c62f4726b07994a/reviews [32m201[0m 26.772 ms - 139[0m
+[2026-02-21T11:34:58.937Z] [info]: [0mGET /v1/movies/ [32m200[0m 19.663 ms - 266[0m
+[2026-02-21T11:35:07.150Z] [info]: [0mPOST /v1/movies/699998235c62f4726b07994a/reviews [32m201[0m 9.390 ms - 139[0m
+[2026-02-21T11:35:09.516Z] [info]: [0mGET /v1/movies/ [32m200[0m 5.609 ms - 408[0m
+[2026-02-21T11:35:36.643Z] [info]: DB connected
+[2026-02-21T11:35:36.645Z] [info]: server listening on port 3000

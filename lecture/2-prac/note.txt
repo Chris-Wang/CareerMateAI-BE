@@ -1,0 +1,39 @@
+/ --- ROOT level --- /
+-- package.json
+-- package-lock.json
+-- src/
+  |-- index.js 入口文件 (app.js, server.js)
+  |-- routes/
+    |-- movie.js / movie.router.js / movies.router.js
+    |-- users.router.js
+    |-- index.js
+  |-- controllers/ (business logic)
+    |-- movies.controller.js
+  |-- models/
+    |-- movie.model.js (Movie.js)
+  |-- middleware/
+    |-- cors.middleware.js
+    |-- parseId.middleware.js
+    |-- log.middleware.js
+  |-- utils (common/)
+    |-- db.js
+    |-- swagger.js (API Document)
+    |-- logger.js
+    |-- config.js (environment)
+  |-- config/
+
+
+/resources
+
+/movies
+  |-- movies.controller.js
+  |-- movies.model.js
+  ....
+
+
+
+
+
+cors
+express.json();
+

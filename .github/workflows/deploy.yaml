@@ -1,0 +1,42 @@
+name: Deploy to Elastic Beanstalk
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Setup node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+
+      - name: install deps
+        run: npm ci
+
+      - name: run tests
+        run: npm test
+
+  deploy:
+    needs: ci
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: generate deployment files
+        run: zip -r deploy.zip . -x "node_modules" ".git/*"
+
+      - name: deploy to EB
+        uses: einaregilsson/beanstalk-deploy@v22
+        with:
+          aws_access_key: ${{ secrets.AWS_ACCESS_KEY_ID }}
+          aws_secret_key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          application_name: jr-fullstack-deploy
+          environment_name: careermate-prod
+          region: ap-southeast-2
+          version_label: ${{ github.sha }}-${{ github.run_number }}
+          deployment_package: deploy.zip

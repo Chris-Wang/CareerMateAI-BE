@@ -1,0 +1,102 @@
+Mason
+
+BFF
+
+nvm
+
+cross origin resource control (cors)
+
+be: http://localhost:3000
+fe: http://localhost:8080
+
+? search = school & name = news
+
+yarn
+pnpm
+
+npm init -y
+
+npm install
+npm i {package_name} {package_name}
+npm uninstall {package_name}
+
+
+npm i {package_name}@latest
+
+
+npm i --save-dev {package_name}  -> devDepencies
+npm i -D {package_name}
+
+npm run dev
+npm run {script}
+npm start
+npm test
+
+
+
+
+
+npm ci
+
+
+npx nodemon index.js
+
+
+
+minimal unbiased
+
+nest.js
+
+Express 5
+
+Restful API
+Representational state transfer
+
+1. versioning - 控制api的版本
+v1 deprecate
+v2
+
+example.com/v1/users
+example.com/v2/users
+
+v1.example.com
+v2.example.com
+
+api.example.com/v1
+
+2. 用名词来表述资源，并且使用复数形式
+resource
+users
+books
+
+/v1/getUsers
+
+3. 用HTTP的方法method,来表示操作的类型
+GET /v1/users
+PATCH /v1/users/:userId
+
+4. 用嵌套的方式定位资源
+
+GET /v1/users/123/books
+
+GET /v1/books?user=123
+
+5. 使用相应的状态码来表示结果
+200 -》 成功
+201 -》 添加成功
+
+6. 返回可读的错误信息
+
+{
+  error: true/"Invalid_email", // error code
+  message: "The email address should follow xxx syntax" // endUserMessage, i18n
+}
+
+{
+  error: 10001
+}
+
+7. 分页 （pagination）
+GET /users?page=1&pageSize=100
+page, limit
+cursor

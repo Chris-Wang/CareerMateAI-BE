@@ -1,0 +1,66 @@
+Database server       -     client (movie app, mongo shell, mongodb compass)
+Database
+Collection - 集合
+Document - 文档
+Field - 字段
+
+Mongodb - document oriented db
+
+Student   address
+S , A
+
+Student
+[
+  {
+    _id: S1,
+    name: N1,
+    addresses: [
+      {
+        _id: A1,
+        city: "Brisbane",
+      },
+      {
+        _id: A2,
+        city: "Sydney",
+      }
+    ]
+  },
+  {
+    _id: S2,
+    name: N2,
+    addresses: [
+      {
+        _id: A1,
+        city: "Brisbane",
+      },
+      {
+        _id: A2,
+        city: "Sydney",
+      }
+    ]
+  }
+]
+
+A
+[
+  {
+    _id: A1,
+    city: "Brisbane",
+    postcode: 4000
+  },
+  {
+    _id: A2,
+    city: "Sydney",
+    postcode: 2001
+  }
+]
+
+
+READ > WRITE
+
+冗余
+
+denormalization
+
+16MB
+

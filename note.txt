@@ -1,0 +1,165 @@
+
+Collections
+
+users
+  fullName
+  email
+  password (At least 8 characters, include letters and numbers.)
+  role
+  field
+  goal
+  avatar
+  displayName
+
+  resetCode
+  resetCodeExpiry
+  resetToken
+  resetTokenExpiry
+
+  passwordHistory (5)
+
+resumes
+
+1 user -> M resume
+
+
+
+stream
+redis
+
+
+
+
+
+
+email already exists
+Invalid email or password. Please try again.
+
+login after successful registration
+
+  The file is too large. Please compress it before uploading.
+  Support only PDF file.
+
+
+
+ERD (entity relational diagram)
+
+eslint
+prettier
+
+
+RBAC
+Role based access controll
+admin, user
+
+ABAC
+attribute based access control
+
+audit log
+
+
+soft delete - 30 days 90 days
+hard delete
+
+cronjob
+
+
+
+avatar
+resume
+
+
+AWS S3 Buckets
+private bucket
+
+presigned url
+
+Signed URL (metadata)
+S3 access key, access token
+
+POST
+PUT
+
+lambda
+serverless function
+
+avatar -> s3 -> xxxx.jpg
+user - avatar -> user.avatar = {bucketname}/{key}/xxx.jpg
+
+GET -> presigned url
+avatar
+resume
+
+/avatar
+/resume
+
+AWS CloudFront
+CDN (Content delivery network)
+{CLOUDFRONT_DOMAIN}/xxxx.jpg
+
+
+
+local
+dev -> main/master
+staging -> every day (UAT)
+prod
+
+Continous delivery / Continuous integration
+CI/CD
+
+AWS Elastic beanstalk
+
+AWS EC2
+PM2 (process manager 2)
+Nginx
+
+ECS (container) -> docker
+
+Lambda -> serverless
+
+cloudwatch
+
+
+
+SLO
+Service level objective
+
+availability 5xx (total request - 5xx requests)/ total request * 100% > 99.9%  99.95%
+latency p99
+
+SLI . SLA
+
+elastic search
+kibana
+
+
+regression test
+
+E2E, end to end, playwright/cypress
+integration, supertest
+Unit, jest
+
+TDD test driven development
+BDD behavior driven development
+
+black box testing
+white box testing
+
+
+*.test.js
+*.spec.js
+
+__tests__
+
+test coverage
+
+Github actions
+
+Jenkins
+
+yaml
+workflow
+trigger
+job
+step
+
